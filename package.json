@@ -1,5 +1,5 @@
 {
-  "name": "cloudflare-browser-rendering",
+  "name": "@iflow-mcp/cloudflare-browser-rendering-mcp",
   "version": "1.0.0",
   "description": "MCP server for providing web context to LLMs using Cloudflare Browser Rendering",
   "main": "dist/index.js",
